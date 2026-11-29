@@ -1,5 +1,6 @@
 import numpy as np
 import torch
+import time
 import torch.nn.functional as F
 import matplotlib.pyplot as plt
 from sklearn.metrics import roc_auc_score
@@ -377,4 +378,58 @@ def visualize_comparison(
 
     plt.tight_layout()
     plt.show()
+
+
+def measure_inference_time(forward_fn, warmup=5, repeats=20):
+    """
+    Measure model inference time in milliseconds.
+
+    Input:
+        forward_fn: Function that runs model inference
+        warmup: Number of warmup runs
+        repeats: Number of timed runs
+
+    Output:
+        Mean, median, and standard deviation in ms
+    """
+
+    if not callable(forward_fn):
+        raise ValueError("forward_fn must be callable")
+
+    if warmup < 0 or repeats < 1:
+        raise ValueError("Invalid warmup or repeats")
+
+    times = []
+
+    with torch.inference_mode():
+
+        # Warm up the model
+        for _ in range(warmup):
+            forward_fn()
+
+        if torch.cuda.is_available():
+            torch.cuda.synchronize()
+
+        # Measure inference time
+        for _ in range(repeats):
+
+            if torch.cuda.is_available():
+                torch.cuda.synchronize()
+
+            start = time.perf_counter()
+
+            forward_fn()
+
+            if torch.cuda.is_available():
+                torch.cuda.synchronize()
+
+            elapsed = (time.perf_counter() - start) * 1000
+            times.append(elapsed)
+
+    return {
+        "mean_ms": float(np.mean(times)),
+        "median_ms": float(np.median(times)),
+        "std_ms": float(np.std(times))
+    }
+
 
