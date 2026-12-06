@@ -47,9 +47,19 @@ from sklearn.metrics import roc_auc_score
 
 
 SIZE = 224
+
 METRIC_COLUMNS = [
-    "Image AUROC", "Pixel AUROC", "Dice", "IoU", "Precision", "Recall",
-    "Image TPR", "Image FPR", "Inference ms/image",
+    "Image Accuracy",
+    "Image Balanced Accuracy",
+    "Image AUROC",
+    "Pixel AUROC",
+    "Dice",
+    "IoU",
+    "Precision",
+    "Recall",
+    "Image TPR",
+    "Image FPR",
+    "Inference ms/image",
 ]
 
 
