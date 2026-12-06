@@ -40,6 +40,7 @@ def augment_normal_image(image, rng):
 
     return result
 
+
 def preview_augmentation(image_path):
     """Display examples for one training image without advancing the training RNG."""
     from pathlib import Path
@@ -73,4 +74,5 @@ def preview_augmentation(image_path):
     plt.show()
     print('Training example:', Path(image_path).name)
     print('Augmentation settings:', AUGMENT_CONFIG)
+
 
