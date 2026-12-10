@@ -1,23 +1,4 @@
-# Datasets, downloaded model weights, and generated checkpoints
-/data/
-/datasets/
-/checkpoints/
-/weights/
-*.pth
-*.pt
-*.ckpt
-*.safetensors
-*.zip
-
-# Credentials and environment files
-.env
-.env.*
-!*.env.example
-*token*
-
-# Runtime/temporary files
-__pycache__/
-*.py[cod]
-.ipynb_checkpoints/
-/content/
-.DS_Store
+checkpoints/drive-download-20261210T165224Z-1-001.zip
+checkpoints/category_pixel_calibration-20261210T165447Z-1-001.zip
+checkpoints/synthetic_cache-20261210T165452Z-1-001.zip
+checkpoints/drive-download-20261210T165248Z-1-001.zip
