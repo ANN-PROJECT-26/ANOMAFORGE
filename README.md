@@ -35,6 +35,9 @@ update it to final folder evry time you update it
 The official normal training images will later be used to train the student network and create synthetic modifications. Real defective test images and their ground-truth masks are for evaluation, not neural-network training. We inspect a few test examples here solely to understand the dataset.
 
 
+Here are some of the checkpoints - on recent experiments
+https://drive.google.com/drive/folders/1hUSz-hIrpl2E4lKAqAF8zuEmQbvsfsiZ?usp=drive_link
+https://drive.google.com/drive/folders/1Npzqp_FLBCzw8EbpJod2DhPgeWm7CVSP?usp=drive_link
 
 Stage 2 is loading the frozen DINOv3 teacher and extracting spatial features. We'll add that code only after Stage 1 is verified.
 
