@@ -1,0 +1,31 @@
+{
+  "stage": "P1 NN3 training and calibration integration",
+  "cache_tag": "8b0850578ca2",
+  "student_checkpoint": "/content/drive/MyDrive/ANOMAFORGE/mvtec_anomaly_detection/checkpoints/student_aug_99b023e7555a_best.pt",
+  "student_sha256": "c89ea80859669591c6278679fbad6ffa09ed6234164b1affe4bed6488d91d170",
+  "nn3_source": "/content/anomaforge_ben/P3/nn3.py",
+  "nn3_sha256": "411873d95da0d9556fcfba12d0bf89977f42a10fd640c685f56e274081e4e66e",
+  "epochs": 5,
+  "batch_size": 4,
+  "base_channels": 16,
+  "learning_rate": 0.001,
+  "use_dice": true,
+  "seed": 42,
+  "map_scale": 10.0,
+  "best_checkpoint": "/content/drive/MyDrive/ANOMAFORGE/mvtec_anomaly_detection/checkpoints/nn3_73de2a0d8c4c_best.pt",
+  "baseline_pixel_threshold": 0.1613189697265618,
+  "nn3_pixel_threshold": 0.65,
+  "threshold_source": "synthetic development masks only",
+  "nn3_synthetic_dev_metrics": {
+    "dice": 0.3662121891975403,
+    "iou": 0.28041887283325195,
+    "n_defective": 66,
+    "clean_fp_pixel_rate": 0.0
+  },
+  "baseline_synthetic_dev_metrics": {
+    "dice": 0.2959693670272827,
+    "iou": 0.21437513828277588,
+    "n_defective": 66,
+    "clean_fp_pixel_rate": 0.002014575293287635
+  }
+}
