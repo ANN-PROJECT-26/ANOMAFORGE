@@ -6,6 +6,7 @@ download files form the above link and place it in your gdrive so that you can
 mount it while running , i have just done for one dataset
 
 Link to our colab notebook - https://colab.research.google.com/drive/13bP3so_mlS9Ubvu5esNMEWwN5tQXeEJ9#scrollTo=550029a3
+Link to our colab notebook - 12/8 (resnet18)https://colab.research.google.com/drive/13bP3so_mlS9Ubvu5esNMEWwN5tQXeEJ9#scrollTo=4TwTXgglyB6m
 
 update it to final folder evry time you update it
 
