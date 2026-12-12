@@ -168,7 +168,7 @@ The notebook automatically clones the relevant project branches or downloads Pyt
 |---|---|
 | `feature/kshitija` | `P1/teacher.py`, `P2/student_resnet18.py`, `P2/train_img_augmentation.py`, `P2/trn_img_augmentation_category.py` |
 | `feature/bschuller` | `P3/synthetic.py`, `P3/nn3.py` |
-| `main` | `P1/p1_nn3_dataset.py`, `P1/p1_nn3_training.py` |
+| `main` (Karthikeya's code) | `P1/p1_nn3_dataset.py`, `P1/p1_nn3_training.py` |
 | `feature/hans` | `P4/evaluation.py`, `P4/p4_full_evaluation.py` |
 
 Ensure that the repository and all four branches are accessible from Colab, including the raw GitHub download URLs used in Cells 38 and 41. The notebook's Git commands and raw downloads assume unauthenticated access. If the repository is private, request access and obtain an accessible source distribution or configure authenticated Git **and** authenticated raw-file retrieval; Hugging Face credentials do not grant GitHub access.
