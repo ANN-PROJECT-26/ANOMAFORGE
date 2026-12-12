@@ -11,7 +11,7 @@ The final pipeline consists of a frozen DINOv3 ViT-S/16 teacher, a ResNet-18 stu
 | Submitted notebook | `a9.ipynb` (included in the submission) |
 | Complete MVTec AD dataset | [Download dataset](https://drive.google.com/drive/folders/1dL21Agp8VwsK7qLYJySwL9-lHSj6BNJa?usp=drive_link) |
 | Saved model checkpoints and associated artifacts | [Download checkpoint bundle](https://github.com/ANN-PROJECT-26/ANOMAFORGE/blob/main/checkpoints/checkpoints-20261210T011736Z-1-001.zip) |
-| checkpoint for nn3 [Link](https://github.com/ANN-PROJECT-26/ANOMAFORGE/blob/main/checkpoints/checkpoints-20261210T011738Z-1-001.zip)
+| checkpoint for nn3 | [Link](https://github.com/ANN-PROJECT-26/ANOMAFORGE/blob/main/checkpoints/checkpoints-20261210T011738Z-1-001.zip)
 | Project source code | [AnomaForge GitHub repository](https://github.com/ANN-PROJECT-26/ANOMAFORGE) |
 | Pretrained DINOv3 teacher | [DINOv3 ViT-S/16 on Hugging Face](https://huggingface.co/facebook/dinov3-vits16-pretrain-lvd1689m) |
 | Google Colab | [Open Colab](https://colab.research.google.com/drive/13bP3so_mlS9Ubvu5esNMEWwN5tQXeEJ9?usp=sharing) |
