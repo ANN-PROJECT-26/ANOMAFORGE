@@ -9,11 +9,12 @@ The final pipeline consists of a frozen DINOv3 ViT-S/16 teacher, a ResNet-18 stu
 | Resource | Link / location |
 |---|---|
 | Submitted notebook | `a9.ipynb` (included in the submission) |
-| Complete MVTec AD dataset | [Download dataset](<INSERT_DATASET_LINK_HERE>) |
-| Saved model checkpoints and associated artifacts | [Download checkpoint bundle](<INSERT_CHECKPOINT_LINK_HERE>) |
+| Complete MVTec AD dataset | [Download dataset](https://drive.google.com/drive/folders/1dL21Agp8VwsK7qLYJySwL9-lHSj6BNJa?usp=drive_link) |
+| Saved model checkpoints and associated artifacts | [Download checkpoint bundle](https://github.com/ANN-PROJECT-26/ANOMAFORGE/blob/main/checkpoints/checkpoints-20261210T011736Z-1-001.zip) |
+| checkpoint for nn3 [Link](https://github.com/ANN-PROJECT-26/ANOMAFORGE/blob/main/checkpoints/checkpoints-20261210T011738Z-1-001.zip)
 | Project source code | [AnomaForge GitHub repository](https://github.com/ANN-PROJECT-26/ANOMAFORGE) |
 | Pretrained DINOv3 teacher | [DINOv3 ViT-S/16 on Hugging Face](https://huggingface.co/facebook/dinov3-vits16-pretrain-lvd1689m) |
-| Google Colab | [Open Colab](https://colab.research.google.com/) |
+| Google Colab | [Open Colab](https://colab.research.google.com/drive/13bP3so_mlS9Ubvu5esNMEWwN5tQXeEJ9?usp=sharing) |
 | Hugging Face access tokens | [Token settings](https://huggingface.co/settings/tokens) |
 
 The dataset and checkpoint links should provide the complete folders, not only individual example images or a single model file. Download and extract archives before running the notebook. If the resources are shared via Google Drive, copy or extract them into the executing user's own Drive, following the structure below.
